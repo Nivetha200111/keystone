@@ -1,0 +1,23 @@
+{
+  "name": "keystone",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "External visualization layer for a ServiceNow CMDB modernization pipeline. Read-only.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "d3-sankey": "^0.12.3",
+    "d3-shape": "^3.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-force-graph-2d": "^1.27.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}
